@@ -1,0 +1,50 @@
+# =========================
+# GENERAL
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+
+# =========================
+# FLUTTER / DART
+# =========================
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/android/.gradle/
+mobile/android/app/build/
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/Flutter.framework
+mobile/ios/Flutter/Flutter.podspec
+mobile/*.iml
+
+# =========================
+# CODEIGNITER / PHP
+# =========================
+web/vendor/
+web/.env
+web/.env.local
+web/.env.production
+
+web/writable/cache/*
+web/writable/logs/*
+web/writable/session/*
+web/writable/debugbar/*
+
+# Keep writable folders
+!web/writable/cache/.gitkeep
+!web/writable/logs/.gitkeep
+!web/writable/session/.gitkeep
+!web/writable/debugbar/.gitkeep
+
+# =========================
+# NODE IF ANY
+# =========================
+web/node_modules/
+web/npm-debug.log
+web/yarn-error.log
